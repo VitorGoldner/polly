@@ -1,0 +1,388 @@
+{% extends "base.html" %}
+
+{% block title %}
+Polly Tour | Turismo e Experiências
+{% endblock %}
+
+
+{% block content %}
+
+<main class="page-home">
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+    <section class="hero" id="inicio">
+
+        <!-- Elementos decorativos de fundo -->
+        <div class="hero-bg-effects" aria-hidden="true">
+
+            <span class="bg-circle bg-circle-1"></span>
+            <span class="bg-circle bg-circle-2"></span>
+            <span class="bg-circle bg-circle-3"></span>
+
+            <span class="travel-line travel-line-1">
+                <i class="bi bi-airplane-fill"></i>
+            </span>
+
+            <span class="travel-line travel-line-2">
+                <i class="bi bi-compass"></i>
+            </span>
+
+        </div>
+
+
+        <div class="hero-container">
+
+
+            <!-- =================================================
+                 CONTEÚDO ESQUERDO
+            ================================================== -->
+            <div class="hero-content">
+
+
+                <!-- LOGO PRINCIPAL -->
+                <div class="hero-logo-wrapper reveal reveal-logo">
+
+                    <img
+                        src="{{ url_for('static', filename='image/POLLY TOUR.png') }}"
+                        alt="Polly Tour"
+                        class="hero-logo"
+                    >
+
+                </div>
+
+
+                <!-- SELO -->
+                <div class="reveal reveal-badge">
+
+                    <span class="hero-badge">
+
+                        <i class="bi bi-geo-alt-fill"></i>
+
+                        Passeios
+
+                        <span class="badge-dot"></span>
+
+                        Turismo
+
+                        <span class="badge-dot"></span>
+
+                        Experiências
+
+                    </span>
+
+                </div>
+
+
+                <!-- TÍTULO -->
+                <div class="hero-heading reveal reveal-title">
+
+                    <h1>
+                        Bem-vindo à
+                        <strong>Polly Tour!</strong>
+                    </h1>
+
+                </div>
+
+
+                <!-- SUBTÍTULO -->
+                <div class="reveal reveal-description">
+
+                    <p class="hero-description">
+                        Descubra os destinos mais incríveis do
+                        <strong>Espírito Santo</strong> e viva
+                        experiências inesquecíveis!
+                    </p>
+
+                </div>
+
+
+                <!-- BOTÕES -->
+                <div class="hero-buttons reveal reveal-buttons">
+
+                    <!--
+                        Depois substituiremos SEUNUMERO pelo número
+                        pessoal da responsável pela Polly Tour.
+                    -->
+                    <a
+                        href="https://wa.me/27998381464"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-whatsapp"
+                    >
+
+                        <span class="btn-icon">
+                            <i class="bi bi-whatsapp"></i>
+                        </span>
+
+                        <span>
+                            Falar com a Polly Tour
+                        </span>
+
+                        <i class="bi bi-arrow-up-right btn-arrow"></i>
+
+                    </a>
+
+
+                    <a
+                        href="https://chat.whatsapp.com/IcjTc0kCxVmIvV8KSfYhEB"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-vip"
+                    >
+
+                        <span class="btn-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </span>
+
+                        <span>
+                            Entrar no Grupo VIP
+                        </span>
+
+                        <i class="bi bi-arrow-up-right btn-arrow"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- MICRO INFORMAÇÕES -->
+                <div class="hero-details reveal reveal-details">
+
+                    <div class="hero-detail">
+
+                        <span class="detail-icon">
+                            <i class="bi bi-bus-front-fill"></i>
+                        </span>
+
+                        <span>
+                            Passeios e excursões
+                        </span>
+
+                    </div>
+
+
+                    <span class="detail-divider"></span>
+
+
+                    <div class="hero-detail">
+
+                        <span class="detail-icon">
+                            <i class="bi bi-heart-fill"></i>
+                        </span>
+
+                        <span>
+                            Experiências especiais
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 IMAGEM DIREITA
+            ================================================== -->
+            <div class="hero-visual reveal reveal-visual">
+
+                <div class="travel-card">
+
+                    <!-- brilho superior -->
+                    <div class="card-light" aria-hidden="true"></div>
+
+
+                    <!-- Imagem -->
+                    <div class="travel-image-wrapper">
+
+                        <img
+                            src="{{ url_for('static', filename='image/turismo.png') }}"
+                            alt="Viagem de turismo em ônibus"
+                            class="travel-image"
+                        >
+
+
+                        <!-- pequena etiqueta na imagem -->
+                        <div class="image-tag">
+
+                            <span class="image-tag-icon">
+                                <i class="bi bi-compass-fill"></i>
+                            </span>
+
+                            <div>
+                                <small>Próxima experiência</small>
+                                <strong>Viva novos destinos</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Rodapé do card -->
+                    <div class="travel-card-footer">
+
+                        <div class="mini-logo-wrapper">
+
+                            <img
+                                src="{{ url_for('static', filename='image/POLLY TOUR.png') }}"
+                                alt=""
+                                class="mini-logo"
+                            >
+
+                        </div>
+
+
+                        <div class="travel-card-text">
+
+                            <strong>
+                                Polly Tour
+                            </strong>
+
+                            <span>
+                                Conectando você a experiências incríveis.
+                            </span>
+
+                        </div>
+
+
+                        <span class="card-heart">
+                            <i class="bi bi-heart-fill"></i>
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Elementos flutuantes do card -->
+
+                <div class="floating-badge floating-badge-top">
+
+                    <span>
+                        <i class="bi bi-stars"></i>
+                    </span>
+
+                    <div>
+                        <small>Experiências</small>
+                        <strong>Inesquecíveis</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="floating-location">
+
+                    <i class="bi bi-geo-alt-fill"></i>
+
+                    <span>
+                        Espírito Santo
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Indicador para parte inferior -->
+        <a
+            href="#conheca"
+            class="scroll-indicator"
+            aria-label="Conheça mais sobre a Polly Tour"
+        >
+
+            <span>
+                Explore
+            </span>
+
+            <div class="scroll-mouse">
+                <span></span>
+            </div>
+
+        </a>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         COMEÇO DA PRÓXIMA SEÇÃO
+         Vamos desenvolver depois
+    ====================================================== -->
+    <section class="intro-preview" id="conheca">
+
+        <div class="intro-preview-container">
+
+            <span class="section-eyebrow">
+                <i class="bi bi-compass"></i>
+                Polly Tour
+            </span>
+
+            <h2>
+                Sua próxima experiência
+                <span>começa aqui.</span>
+            </h2>
+
+            <p>
+                Passeios pensados para transformar cada viagem
+                em uma lembrança especial.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         REDES SOCIAIS FLUTUANTES
+    ====================================================== -->
+    <nav
+        class="floating-social"
+        aria-label="Redes sociais da Polly Tour"
+    >
+
+        <a
+            href="https://wa.me/27998381464"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="floating-social-btn floating-whatsapp"
+            aria-label="Falar com a Polly Tour pelo WhatsApp"
+        >
+
+            <i class="bi bi-whatsapp"></i>
+
+            <span class="floating-tooltip">
+                WhatsApp
+            </span>
+
+        </a>
+
+
+        <a
+            href="https://www.instagram.com/polly_tour_/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="floating-social-btn floating-instagram"
+            aria-label="Instagram da Polly Tour"
+        >
+
+            <i class="bi bi-instagram"></i>
+
+            <span class="floating-tooltip">
+                Instagram
+            </span>
+
+        </a>
+
+    </nav>
+
+</main>
+
+{% endblock %}

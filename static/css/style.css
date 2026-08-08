@@ -1,0 +1,4184 @@
+/* =========================================================
+   POLLY TOUR
+   Landing Page
+========================================================= */
+
+
+/* =========================================================
+   VARIÁVEIS
+========================================================= */
+
+:root {
+
+    --pink: #ed5b8d;
+    --pink-dark: #d94176;
+    --pink-deep: #ca386b;
+
+    --pink-light: #f77da5;
+    --pink-soft: #fff0f5;
+    --pink-ultra-soft: #fff8fb;
+
+    --white: #ffffff;
+
+    --dark: #202027;
+    --gray: #666672;
+
+    --whatsapp: #25d366;
+
+    --radius-sm: 14px;
+    --radius-md: 22px;
+    --radius-lg: 32px;
+
+    --shadow-soft:
+        0 20px 60px rgba(89, 14, 44, 0.14);
+
+    --shadow-card:
+        0 32px 80px rgba(91, 16, 48, 0.22);
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    font-family: "Montserrat", sans-serif;
+
+    background:
+        var(--pink-ultra-soft);
+
+    color:
+        var(--dark);
+
+    overflow-x: hidden;
+
+}
+
+
+a {
+    color: inherit;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================================================
+   HOME
+========================================================= */
+
+.page-home {
+
+    width: 100%;
+
+    overflow: hidden;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    padding:
+        70px 7% 80px;
+
+    isolation: isolate;
+
+
+    background:
+
+        radial-gradient(
+            circle at 78% 18%,
+            rgba(255, 255, 255, 0.16) 0%,
+            rgba(255, 255, 255, 0) 28%
+        ),
+
+        radial-gradient(
+            circle at 15% 100%,
+            rgba(255, 255, 255, 0.10) 0%,
+            rgba(255, 255, 255, 0) 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #ee6091 0%,
+            #e95788 48%,
+            #dc4a7d 100%
+        );
+
+}
+
+
+/* textura leve */
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -3;
+
+    opacity: 0.12;
+
+    pointer-events: none;
+
+    background-image:
+
+        linear-gradient(
+            rgba(255, 255, 255, 0.09) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.09) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        70px 70px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.45),
+            transparent
+        );
+
+}
+
+
+/* glow principal */
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 750px;
+    height: 750px;
+
+    left: -390px;
+    bottom: -470px;
+
+    border-radius: 50%;
+
+    z-index: -2;
+
+    border:
+        75px solid rgba(255, 255, 255, 0.055);
+
+    box-shadow:
+
+        0 0 0 55px
+        rgba(255, 255, 255, 0.035),
+
+        0 0 0 125px
+        rgba(255, 255, 255, 0.018);
+
+}
+
+
+/* =========================================================
+   EFEITOS DO FUNDO
+========================================================= */
+
+.hero-bg-effects {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+
+.bg-circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(2px);
+
+}
+
+
+.bg-circle-1 {
+
+    width: 280px;
+    height: 280px;
+
+    right: 7%;
+    top: -150px;
+
+    background:
+        rgba(255, 255, 255, 0.055);
+
+}
+
+
+.bg-circle-2 {
+
+    width: 170px;
+    height: 170px;
+
+    right: 42%;
+    bottom: 5%;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.10);
+
+}
+
+
+.bg-circle-3 {
+
+    width: 70px;
+    height: 70px;
+
+    left: 47%;
+    top: 12%;
+
+    background:
+        rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* pequenos ícones */
+
+.travel-line {
+
+    position: absolute;
+
+    color:
+        rgba(255, 255, 255, 0.12);
+
+}
+
+
+.travel-line-1 {
+
+    left: 4%;
+    top: 22%;
+
+    font-size: 2.5rem;
+
+    transform:
+        rotate(-18deg);
+
+    animation:
+        decorativeFloat 8s ease-in-out infinite;
+
+}
+
+
+.travel-line-2 {
+
+    right: 4%;
+    bottom: 15%;
+
+    font-size: 3.5rem;
+
+    animation:
+        decorativeFloat 10s ease-in-out infinite reverse;
+
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.hero-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 1240px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.06fr)
+        minmax(380px, 0.94fr);
+
+    align-items: center;
+
+    gap: clamp(45px, 6vw, 90px);
+
+}
+
+
+/* =========================================================
+   CONTEÚDO
+========================================================= */
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 3;
+
+    color:
+        var(--white);
+
+}
+
+
+/* =========================================================
+   LOGO PRINCIPAL
+========================================================= */
+
+.hero-logo-wrapper {
+
+    width: fit-content;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero-logo {
+
+    display: block;
+
+    width: clamp(145px, 12vw, 190px);
+
+    height: auto;
+
+    object-fit: contain;
+
+    filter:
+        drop-shadow(
+            0 12px 20px
+            rgba(105, 15, 49, 0.12)
+        );
+
+}
+
+
+/* =========================================================
+   BADGE
+========================================================= */
+
+.hero-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding:
+        9px 15px;
+
+    margin-bottom:
+        20px;
+
+    border-radius:
+        999px;
+
+    color:
+        rgba(255, 255, 255, 0.96);
+
+    background:
+        rgba(255, 255, 255, 0.10);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.22);
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255, 255, 255, 0.12);
+
+    backdrop-filter:
+        blur(12px);
+
+    -webkit-backdrop-filter:
+        blur(12px);
+
+    font-size:
+        0.78rem;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        0.15px;
+
+}
+
+
+.hero-badge > i {
+
+    font-size:
+        0.95rem;
+
+}
+
+
+.badge-dot {
+
+    width:
+        4px;
+
+    height:
+        4px;
+
+    flex:
+        0 0 4px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(255, 255, 255, 0.70);
+
+}
+
+
+/* =========================================================
+   TÍTULO
+========================================================= */
+
+.hero-heading h1 {
+
+    max-width:
+        680px;
+
+    margin-bottom:
+        20px;
+
+    font-size:
+        clamp(3.3rem, 5.2vw, 5.4rem);
+
+    line-height:
+        0.98;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        -4px;
+
+    text-wrap:
+        balance;
+
+}
+
+
+.hero-heading h1 strong {
+
+    display:
+        block;
+
+    font-weight:
+        800;
+
+    color:
+        var(--white);
+
+}
+
+
+/* =========================================================
+   DESCRIÇÃO
+========================================================= */
+
+.hero-description {
+
+    max-width:
+        620px;
+
+    margin-bottom:
+        30px;
+
+    color:
+        rgba(255, 255, 255, 0.91);
+
+    font-size:
+        clamp(1rem, 1.4vw, 1.1rem);
+
+    font-weight:
+        450;
+
+    line-height:
+        1.75;
+
+}
+
+
+.hero-description strong {
+
+    color:
+        var(--white);
+
+    font-weight:
+        700;
+
+}
+
+
+/* =========================================================
+   BOTÕES
+========================================================= */
+
+.hero-buttons {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.btn {
+
+    position:
+        relative;
+
+    overflow:
+        hidden;
+
+    min-height:
+        58px;
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        10px;
+
+    padding:
+        0 20px;
+
+    border-radius:
+        999px;
+
+    text-decoration:
+        none;
+
+    font-size:
+        0.91rem;
+
+    font-weight:
+        750;
+
+    transition:
+
+        transform 0.28s ease,
+        box-shadow 0.28s ease,
+        color 0.28s ease,
+        background 0.28s ease,
+        border-color 0.28s ease;
+
+}
+
+
+/* luz passando sobre botão */
+
+.btn::before {
+
+    content: "";
+
+    position:
+        absolute;
+
+    top:
+        -50%;
+
+    left:
+        -100%;
+
+    width:
+        55%;
+
+    height:
+        200%;
+
+    transform:
+        rotate(20deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, 0.40),
+            transparent
+        );
+
+    transition:
+        left 0.65s ease;
+
+}
+
+
+.btn:hover::before {
+
+    left:
+        140%;
+
+}
+
+
+.btn-icon {
+
+    width:
+        31px;
+
+    height:
+        31px;
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    font-size:
+        1rem;
+
+}
+
+
+.btn-arrow {
+
+    margin-left:
+        3px;
+
+    font-size:
+        0.88rem;
+
+    transition:
+        transform 0.25s ease;
+
+}
+
+
+.btn:hover .btn-arrow {
+
+    transform:
+        translate(2px, -2px);
+
+}
+
+
+/* WhatsApp */
+
+.btn-whatsapp {
+
+    color:
+        var(--pink-dark);
+
+    background:
+        var(--white);
+
+    box-shadow:
+        0 16px 34px
+        rgba(104, 21, 52, 0.16);
+
+}
+
+
+.btn-whatsapp .btn-icon {
+
+    color:
+        var(--pink);
+
+    background:
+        var(--pink-soft);
+
+}
+
+
+.btn-whatsapp:hover {
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+        0 22px 45px
+        rgba(104, 21, 52, 0.22);
+
+}
+
+
+/* VIP */
+
+.btn-vip {
+
+    color:
+        var(--white);
+
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    border:
+        2px solid rgba(255, 255, 255, 0.72);
+
+    backdrop-filter:
+        blur(12px);
+
+    -webkit-backdrop-filter:
+        blur(12px);
+
+}
+
+
+.btn-vip .btn-icon {
+
+    color:
+        var(--white);
+
+    background:
+        rgba(255, 255, 255, 0.11);
+
+}
+
+
+.btn-vip:hover {
+
+    transform:
+        translateY(-4px);
+
+    background:
+        rgba(255, 255, 255, 0.13);
+
+    border-color:
+        var(--white);
+
+}
+
+
+/* =========================================================
+   MICRO INFORMAÇÕES
+========================================================= */
+
+.hero-details {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        16px;
+
+    color:
+        rgba(255, 255, 255, 0.80);
+
+    font-size:
+        0.76rem;
+
+    font-weight:
+        600;
+
+}
+
+
+.hero-detail {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+}
+
+
+.detail-icon {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    color:
+        var(--white);
+
+}
+
+
+.detail-divider {
+
+    width:
+        1px;
+
+    height:
+        18px;
+
+    background:
+        rgba(255, 255, 255, 0.25);
+
+}
+
+
+/* =========================================================
+   ÁREA VISUAL
+========================================================= */
+
+.hero-visual {
+
+    position:
+        relative;
+
+    width:
+        100%;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    perspective:
+        1200px;
+
+}
+
+
+/* =========================================================
+   CARD DA IMAGEM
+========================================================= */
+
+.travel-card {
+
+    position:
+        relative;
+
+    z-index:
+        3;
+
+    width:
+        min(100%, 490px);
+
+    padding:
+        14px;
+
+    border-radius:
+        31px;
+
+    background:
+        rgba(255, 255, 255, 0.13);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.22);
+
+    box-shadow:
+        var(--shadow-card);
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    transform:
+        rotateY(-2deg)
+        rotateX(1deg);
+
+    animation:
+        cardFloating 5s
+        ease-in-out infinite;
+
+}
+
+
+/* brilho interno */
+
+.travel-card::before {
+
+    content: "";
+
+    position:
+        absolute;
+
+    inset:
+        1px;
+
+    border-radius:
+        30px;
+
+    pointer-events:
+        none;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255, 255, 255, 0.20);
+
+}
+
+
+.card-light {
+
+    position:
+        absolute;
+
+    width:
+        190px;
+
+    height:
+        190px;
+
+    top:
+        -80px;
+
+    right:
+        -70px;
+
+    border-radius:
+        50%;
+
+    pointer-events:
+        none;
+
+    background:
+        rgba(255, 255, 255, 0.13);
+
+    filter:
+        blur(35px);
+
+}
+
+
+/* =========================================================
+   IMAGEM
+========================================================= */
+
+.travel-image-wrapper {
+
+    position:
+        relative;
+
+    width:
+        100%;
+
+    overflow:
+        hidden;
+
+    border-radius:
+        23px;
+
+    background:
+        #f2cbd9;
+
+}
+
+
+/*
+    IMPORTANTE:
+
+    contain = mostra a imagem inteira.
+
+    Se um dia preferirmos preencher todo o card,
+    podemos voltar para object-fit: cover.
+*/
+
+.travel-image {
+
+    display:
+        block;
+
+    width:
+        100%;
+
+    height:
+        auto;
+
+    max-height:
+        390px;
+
+    object-fit:
+        contain;
+
+    object-position:
+        center;
+
+    border-radius:
+        inherit;
+
+    transition:
+        transform 0.7s
+        cubic-bezier(.2, .75, .25, 1);
+
+}
+
+
+.travel-card:hover .travel-image {
+
+    transform:
+        scale(1.025);
+
+}
+
+
+/* =========================================================
+   ETIQUETA DENTRO DA IMAGEM
+========================================================= */
+
+.image-tag {
+
+    position:
+        absolute;
+
+    left:
+        14px;
+
+    bottom:
+        14px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        9px;
+
+    max-width:
+        calc(100% - 28px);
+
+    padding:
+        9px 12px 9px 9px;
+
+    border-radius:
+        15px;
+
+    color:
+        var(--white);
+
+    background:
+        rgba(55, 34, 43, 0.44);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.17);
+
+    box-shadow:
+        0 12px 24px
+        rgba(0, 0, 0, 0.14);
+
+    backdrop-filter:
+        blur(12px);
+
+    -webkit-backdrop-filter:
+        blur(12px);
+
+}
+
+
+.image-tag-icon {
+
+    width:
+        35px;
+
+    height:
+        35px;
+
+    flex:
+        0 0 35px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        11px;
+
+    color:
+        var(--pink-dark);
+
+    background:
+        var(--white);
+
+}
+
+
+.image-tag div {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    min-width:
+        0;
+
+}
+
+
+.image-tag small {
+
+    margin-bottom:
+        1px;
+
+    color:
+        rgba(255, 255, 255, 0.72);
+
+    font-size:
+        0.62rem;
+
+}
+
+
+.image-tag strong {
+
+    overflow:
+        hidden;
+
+    text-overflow:
+        ellipsis;
+
+    white-space:
+        nowrap;
+
+    font-size:
+        0.76rem;
+
+}
+
+
+/* =========================================================
+   RODAPÉ DO CARD
+========================================================= */
+
+.travel-card-footer {
+
+    min-height:
+        76px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    padding:
+        13px 5px 2px;
+
+    color:
+        var(--white);
+
+}
+
+
+.mini-logo-wrapper {
+
+    width:
+        50px;
+
+    height:
+        50px;
+
+    flex:
+        0 0 50px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        14px;
+
+    background:
+        rgba(255, 255, 255, 0.10);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.14);
+
+}
+
+
+.mini-logo {
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    object-fit:
+        contain;
+
+}
+
+
+.travel-card-text {
+
+    min-width:
+        0;
+
+    flex:
+        1;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        3px;
+
+}
+
+
+.travel-card-text strong {
+
+    font-size:
+        0.91rem;
+
+}
+
+
+.travel-card-text span {
+
+    overflow:
+        hidden;
+
+    color:
+        rgba(255, 255, 255, 0.82);
+
+    font-size:
+        0.72rem;
+
+    white-space:
+        nowrap;
+
+    text-overflow:
+        ellipsis;
+
+}
+
+
+.card-heart {
+
+    width:
+        35px;
+
+    height:
+        35px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    color:
+        var(--white);
+
+    background:
+        rgba(255, 255, 255, 0.10);
+
+    font-size:
+        0.82rem;
+
+}
+
+
+/* =========================================================
+   BADGES FLUTUANTES DO CARD
+========================================================= */
+
+.floating-badge {
+
+    position:
+        absolute;
+
+    z-index:
+        5;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        9px;
+
+    padding:
+        10px 13px;
+
+    border-radius:
+        16px;
+
+    color:
+        var(--pink-dark);
+
+    background:
+        rgba(255, 255, 255, 0.94);
+
+    box-shadow:
+        0 16px 40px
+        rgba(101, 20, 53, 0.17);
+
+    animation:
+        badgeFloat
+        4.2s ease-in-out infinite;
+
+}
+
+
+.floating-badge-top {
+
+    right:
+        -35px;
+
+    top:
+        18%;
+
+}
+
+
+.floating-badge > span {
+
+    width:
+        35px;
+
+    height:
+        35px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        11px;
+
+    color:
+        var(--white);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--pink),
+            var(--pink-dark)
+        );
+
+}
+
+
+.floating-badge div {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+}
+
+
+.floating-badge small {
+
+    color:
+        #9b7080;
+
+    font-size:
+        0.58rem;
+
+}
+
+
+.floating-badge strong {
+
+    color:
+        var(--pink-dark);
+
+    font-size:
+        0.70rem;
+
+}
+
+
+.floating-location {
+
+    position:
+        absolute;
+
+    z-index:
+        5;
+
+    left:
+        -28px;
+
+    bottom:
+        17%;
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    padding:
+        10px 14px;
+
+    border-radius:
+        999px;
+
+    color:
+        var(--pink-dark);
+
+    background:
+        rgba(255, 255, 255, 0.94);
+
+    box-shadow:
+        0 15px 35px
+        rgba(101, 20, 53, 0.17);
+
+    font-size:
+        0.71rem;
+
+    font-weight:
+        750;
+
+    animation:
+        locationFloat
+        5s ease-in-out infinite;
+
+}
+
+
+.floating-location i {
+
+    color:
+        var(--pink);
+
+}
+
+
+/* =========================================================
+   INDICADOR DE SCROLL
+========================================================= */
+
+.scroll-indicator {
+
+    position:
+        absolute;
+
+    z-index:
+        5;
+
+    left:
+        50%;
+
+    bottom:
+        20px;
+
+    transform:
+        translateX(-50%);
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    gap:
+        7px;
+
+    color:
+        rgba(255, 255, 255, 0.64);
+
+    text-decoration:
+        none;
+
+}
+
+
+.scroll-indicator > span {
+
+    font-size:
+        0.58rem;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        2px;
+
+    text-transform:
+        uppercase;
+
+}
+
+
+.scroll-mouse {
+
+    width:
+        23px;
+
+    height:
+        36px;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    padding-top:
+        7px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.44);
+
+    border-radius:
+        20px;
+
+}
+
+
+.scroll-mouse span {
+
+    width:
+        3px;
+
+    height:
+        7px;
+
+    border-radius:
+        5px;
+
+    background:
+        var(--white);
+
+    animation:
+        mouseScroll
+        1.7s ease-in-out infinite;
+
+}
+
+
+/* =========================================================
+   SOCIAL FLUTUANTE
+========================================================= */
+
+.floating-social {
+
+    position:
+        fixed;
+
+    right:
+        18px;
+
+    bottom:
+        20px;
+
+    z-index:
+        1000;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        10px;
+
+}
+
+
+.floating-social-btn {
+
+    position:
+        relative;
+
+    width:
+        54px;
+
+    height:
+        54px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    color:
+        var(--white);
+
+    text-decoration:
+        none;
+
+    font-size:
+        1.3rem;
+
+    box-shadow:
+        0 12px 26px
+        rgba(40, 16, 24, 0.20);
+
+    transition:
+
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.floating-social-btn:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.05);
+
+    box-shadow:
+        0 18px 32px
+        rgba(40, 16, 24, 0.27);
+
+}
+
+
+.floating-whatsapp {
+
+    background:
+        var(--whatsapp);
+
+}
+
+
+.floating-instagram {
+
+    background:
+        linear-gradient(
+            135deg,
+            #833ab4,
+            #fd1d1d,
+            #fcb045
+        );
+
+}
+
+
+.floating-tooltip {
+
+    position:
+        absolute;
+
+    top:
+        50%;
+
+    right:
+        calc(100% + 10px);
+
+    transform:
+        translate(
+            8px,
+            -50%
+        );
+
+    padding:
+        7px 10px;
+
+    border-radius:
+        8px;
+
+    color:
+        var(--white);
+
+    background:
+        rgba(36, 27, 31, 0.92);
+
+    opacity:
+        0;
+
+    visibility:
+        hidden;
+
+    pointer-events:
+        none;
+
+    font-size:
+        0.69rem;
+
+    font-weight:
+        650;
+
+    white-space:
+        nowrap;
+
+    transition:
+        all 0.25s ease;
+
+}
+
+
+.floating-social-btn:hover
+.floating-tooltip {
+
+    opacity:
+        1;
+
+    visibility:
+        visible;
+
+    transform:
+        translate(
+            0,
+            -50%
+        );
+
+}
+
+
+/* =========================================================
+   SEGUNDA SEÇÃO - INÍCIO
+========================================================= */
+
+.intro-preview {
+
+    position:
+        relative;
+
+    min-height:
+        430px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    padding:
+        90px 7%;
+
+    background:
+
+        radial-gradient(
+            circle at 85% 20%,
+            #ffe5ef 0%,
+            transparent 28%
+        ),
+
+        var(--pink-ultra-soft);
+
+}
+
+
+.intro-preview-container {
+
+    width:
+        100%;
+
+    max-width:
+        1100px;
+
+    margin:
+        0 auto;
+
+}
+
+
+.section-eyebrow {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        7px;
+
+    margin-bottom:
+        15px;
+
+    color:
+        var(--pink-dark);
+
+    font-size:
+        0.78rem;
+
+    font-weight:
+        750;
+
+    text-transform:
+        uppercase;
+
+    letter-spacing:
+        1.4px;
+
+}
+
+
+.intro-preview h2 {
+
+    max-width:
+        720px;
+
+    margin-bottom:
+        20px;
+
+    color:
+        var(--dark);
+
+    font-size:
+        clamp(2.3rem, 4.2vw, 4.3rem);
+
+    line-height:
+        1.02;
+
+    letter-spacing:
+        -3px;
+
+}
+
+
+.intro-preview h2 span {
+
+    color:
+        var(--pink);
+
+}
+
+
+.intro-preview p {
+
+    max-width:
+        580px;
+
+    color:
+        var(--gray);
+
+    font-size:
+        1rem;
+
+    line-height:
+        1.7;
+
+}
+
+
+/* =========================================================
+   ANIMAÇÃO DE ENTRADA
+========================================================= */
+
+.reveal {
+
+    opacity:
+        0;
+
+    transform:
+        translateY(24px);
+
+    animation:
+        revealUp 0.8s
+        cubic-bezier(.2, .72, .25, 1)
+        forwards;
+
+}
+
+
+.reveal-logo {
+
+    animation-delay:
+        0.08s;
+
+}
+
+
+.reveal-badge {
+
+    animation-delay:
+        0.16s;
+
+}
+
+
+.reveal-title {
+
+    animation-delay:
+        0.24s;
+
+}
+
+
+.reveal-description {
+
+    animation-delay:
+        0.34s;
+
+}
+
+
+.reveal-buttons {
+
+    animation-delay:
+        0.44s;
+
+}
+
+
+.reveal-details {
+
+    animation-delay:
+        0.54s;
+
+}
+
+
+.reveal-visual {
+
+    transform:
+        translateX(35px);
+
+    animation:
+        revealRight 1s
+        cubic-bezier(.2, .72, .25, 1)
+        0.34s forwards;
+
+}
+
+
+/* =========================================================
+   KEYFRAMES
+========================================================= */
+
+@keyframes revealUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes revealRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+@keyframes cardFloating {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0)
+            rotateY(-2deg)
+            rotateX(1deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-8px)
+            rotateY(-1deg)
+            rotateX(0.5deg);
+
+    }
+
+}
+
+
+@keyframes badgeFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-7px);
+    }
+
+}
+
+
+@keyframes locationFloat {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0)
+            rotate(-1deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(6px)
+            rotate(1deg);
+
+    }
+
+}
+
+
+@keyframes decorativeFloat {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0)
+            rotate(-18deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-14px)
+            rotate(-12deg);
+
+    }
+
+}
+
+
+@keyframes mouseScroll {
+
+    0% {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(0);
+
+    }
+
+    30% {
+
+        opacity:
+            1;
+
+    }
+
+    100% {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(11px);
+
+    }
+
+}
+
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .hero {
+
+        padding:
+            65px 6% 90px;
+
+    }
+
+
+    .hero-container {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(350px, 0.9fr);
+
+        gap:
+            40px;
+
+    }
+
+
+    .hero-heading h1 {
+
+        font-size:
+            clamp(3rem, 5.6vw, 4.4rem);
+
+    }
+
+
+    .floating-badge-top {
+
+        right:
+            -10px;
+
+    }
+
+
+    .floating-location {
+
+        left:
+            -10px;
+
+    }
+
+}
+
+
+/* =========================================================
+   TABLET / MOBILE
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .hero {
+
+        padding:
+            48px 6% 90px;
+
+    }
+
+
+    .hero-container {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            45px;
+
+        text-align:
+            center;
+
+    }
+
+
+    .hero-content {
+
+        max-width:
+            680px;
+
+        margin:
+            0 auto;
+
+    }
+
+
+    .hero-logo-wrapper {
+
+        margin:
+            0 auto 18px;
+
+    }
+
+
+    .hero-badge {
+
+        margin-bottom:
+            18px;
+
+    }
+
+
+    .hero-heading h1 {
+
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+
+    }
+
+
+    .hero-description {
+
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content:
+            center;
+
+    }
+
+
+    .hero-details {
+
+        justify-content:
+            center;
+
+    }
+
+
+    .hero-visual {
+
+        max-width:
+            570px;
+
+        margin:
+            0 auto;
+
+    }
+
+
+    .travel-card {
+
+        width:
+            min(100%, 520px);
+
+    }
+
+
+    .floating-badge-top {
+
+        right:
+            -20px;
+
+    }
+
+
+    .floating-location {
+
+        left:
+            -20px;
+
+    }
+
+
+    .scroll-indicator {
+
+        display:
+            none;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+
+        min-height:
+            auto;
+
+        padding:
+            35px 18px 75px;
+
+    }
+
+
+    .hero::after {
+
+        width:
+            520px;
+
+        height:
+            520px;
+
+        left:
+            -350px;
+
+        bottom:
+            -360px;
+
+        border-width:
+            55px;
+
+    }
+
+
+    .hero-container {
+
+        gap:
+            35px;
+
+    }
+
+
+    .hero-logo {
+
+        width:
+            145px;
+
+    }
+
+
+    .hero-badge {
+
+        max-width:
+            100%;
+
+        padding:
+            8px 12px;
+
+        gap:
+            6px;
+
+        font-size:
+            0.66rem;
+
+    }
+
+
+    .hero-heading h1 {
+
+        margin-bottom:
+            18px;
+
+        font-size:
+            clamp(2.65rem, 13vw, 3.45rem);
+
+        letter-spacing:
+            -2.7px;
+
+    }
+
+
+    .hero-description {
+
+        margin-bottom:
+            25px;
+
+        padding:
+            0 2px;
+
+        font-size:
+            0.94rem;
+
+        line-height:
+            1.68;
+
+    }
+
+
+    .hero-buttons {
+
+        width:
+            100%;
+
+        flex-direction:
+            column;
+
+        gap:
+            10px;
+
+        margin-bottom:
+            23px;
+
+    }
+
+
+    .btn {
+
+        width:
+            100%;
+
+        min-height:
+            56px;
+
+        font-size:
+            0.88rem;
+
+    }
+
+
+    .hero-details {
+
+        gap:
+            10px;
+
+        font-size:
+            0.67rem;
+
+    }
+
+
+    .detail-divider {
+
+        display:
+            none;
+
+    }
+
+
+    .travel-card {
+
+        padding:
+            10px;
+
+        border-radius:
+            25px;
+
+        transform:
+            none;
+
+        animation:
+            mobileCardFloat
+            5s ease-in-out infinite;
+
+    }
+
+
+    .travel-image-wrapper {
+
+        border-radius:
+            18px;
+
+    }
+
+
+    .travel-image {
+
+        max-height:
+            none;
+
+    }
+
+
+    .image-tag {
+
+        left:
+            9px;
+
+        bottom:
+            9px;
+
+        max-width:
+            calc(100% - 18px);
+
+        padding:
+            7px 10px 7px 7px;
+
+    }
+
+
+    .image-tag-icon {
+
+        width:
+            31px;
+
+        height:
+            31px;
+
+        flex-basis:
+            31px;
+
+    }
+
+
+    .image-tag small {
+
+        font-size:
+            0.56rem;
+
+    }
+
+
+    .image-tag strong {
+
+        font-size:
+            0.66rem;
+
+    }
+
+
+    .travel-card-footer {
+
+        min-height:
+            66px;
+
+        padding:
+            10px 3px 1px;
+
+    }
+
+
+    .mini-logo-wrapper {
+
+        width:
+            44px;
+
+        height:
+            44px;
+
+        flex-basis:
+            44px;
+
+    }
+
+
+    .mini-logo {
+
+        width:
+            37px;
+
+        height:
+            37px;
+
+    }
+
+
+    .travel-card-text {
+
+        text-align:
+            left;
+
+    }
+
+
+    .travel-card-text strong {
+
+        font-size:
+            0.82rem;
+
+    }
+
+
+    .travel-card-text span {
+
+        font-size:
+            0.62rem;
+
+    }
+
+
+    .floating-badge {
+
+        display:
+            none;
+
+    }
+
+
+    .floating-location {
+
+        left:
+            50%;
+
+        bottom:
+            -18px;
+
+        transform:
+            translateX(-50%);
+
+        animation:
+            none;
+
+        font-size:
+            0.65rem;
+
+    }
+
+
+    .floating-social {
+
+        right:
+            12px;
+
+        bottom:
+            14px;
+
+        gap:
+            8px;
+
+    }
+
+
+    .floating-social-btn {
+
+        width:
+            49px;
+
+        height:
+            49px;
+
+        font-size:
+            1.16rem;
+
+    }
+
+
+    .floating-tooltip {
+
+        display:
+            none;
+
+    }
+
+
+    .intro-preview {
+
+        min-height:
+            360px;
+
+        padding:
+            75px 20px;
+
+        text-align:
+            center;
+
+    }
+
+
+    .intro-preview h2 {
+
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+
+        letter-spacing:
+            -2px;
+
+    }
+
+
+    .intro-preview p {
+
+        margin:
+            0 auto;
+
+        font-size:
+            0.92rem;
+
+    }
+
+}
+
+
+@keyframes mobileCardFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-5px);
+    }
+
+}
+
+
+/* =========================================================
+   TELAS MUITO PEQUENAS
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .hero {
+
+        padding-left:
+            14px;
+
+        padding-right:
+            14px;
+
+    }
+
+
+    .hero-heading h1 {
+
+        font-size:
+            2.45rem;
+
+    }
+
+
+    .hero-badge {
+
+        font-size:
+            0.61rem;
+
+    }
+
+
+    .hero-details {
+
+        flex-direction:
+            column;
+
+        gap:
+            7px;
+
+    }
+
+}
+
+
+/* =========================================================
+   ACESSIBILIDADE
+   Usuários que desabilitam animações
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior:
+            auto;
+    }
+
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration:
+            0.01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            0.01ms !important;
+
+    }
+
+
+    .reveal,
+    .reveal-visual {
+
+        opacity:
+            1;
+
+        transform:
+            none;
+
+    }
+
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   Desktop permanece inalterado
+========================================================= */
+
+
+/* =========================================================
+   NOTEBOOKS / TABLETS GRANDES
+   851px até 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .hero {
+        padding:
+            60px 5% 85px;
+    }
+
+
+    .hero-container {
+        max-width:
+            980px;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(340px, 0.88fr);
+
+        gap:
+            38px;
+    }
+
+
+    .hero-logo {
+        width:
+            150px;
+    }
+
+
+    .hero-heading h1 {
+        font-size:
+            clamp(3rem, 5vw, 4.3rem);
+
+        letter-spacing:
+            -3px;
+    }
+
+
+    .hero-description {
+        font-size:
+            0.98rem;
+
+        line-height:
+            1.7;
+    }
+
+
+    .btn {
+        min-height:
+            55px;
+
+        padding:
+            0 17px;
+
+        font-size:
+            0.84rem;
+    }
+
+
+    .travel-card {
+        width:
+            min(100%, 440px);
+    }
+
+
+    .travel-image {
+        max-height:
+            350px;
+    }
+
+
+    .floating-badge-top {
+        right:
+            -8px;
+    }
+
+
+    .floating-location {
+        left:
+            -8px;
+    }
+
+}
+
+
+
+/* =========================================================
+   TABLET
+   601px até 850px
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .hero {
+        min-height:
+            auto;
+
+        padding:
+            48px 40px 85px;
+    }
+
+
+    /*
+       Passa de duas colunas para uma coluna.
+       Primeiro conteúdo, depois imagem.
+    */
+    .hero-container {
+        grid-template-columns:
+            1fr;
+
+        max-width:
+            680px;
+
+        gap:
+            42px;
+
+        text-align:
+            center;
+    }
+
+
+    .hero-content {
+        width:
+            100%;
+
+        max-width:
+            620px;
+
+        margin:
+            0 auto;
+    }
+
+
+    /* LOGO */
+
+    .hero-logo-wrapper {
+        margin:
+            0 auto 18px;
+    }
+
+
+    .hero-logo {
+        width:
+            160px;
+    }
+
+
+    /* BADGE */
+
+    .hero-badge {
+        margin-bottom:
+            17px;
+
+        font-size:
+            0.72rem;
+    }
+
+
+    /* TÍTULO */
+
+    .hero-heading h1 {
+        max-width:
+            600px;
+
+        margin:
+            0 auto 18px;
+
+        font-size:
+            clamp(3rem, 8vw, 4.2rem);
+
+        line-height:
+            1;
+
+        letter-spacing:
+            -3px;
+    }
+
+
+    /* DESCRIÇÃO */
+
+    .hero-description {
+        max-width:
+            550px;
+
+        margin:
+            0 auto 28px;
+
+        font-size:
+            1rem;
+
+        line-height:
+            1.7;
+    }
+
+
+    /* BOTÕES */
+
+    .hero-buttons {
+        justify-content:
+            center;
+
+        margin-bottom:
+            25px;
+    }
+
+
+    .btn {
+        min-height:
+            56px;
+
+        padding:
+            0 21px;
+
+        font-size:
+            0.87rem;
+    }
+
+
+    /* INFORMAÇÕES ABAIXO DOS BOTÕES */
+
+    .hero-details {
+        justify-content:
+            center;
+
+        font-size:
+            0.72rem;
+    }
+
+
+    /* CARD */
+
+    .hero-visual {
+        width:
+            100%;
+
+        max-width:
+            560px;
+
+        margin:
+            0 auto;
+
+        padding:
+            0 20px;
+    }
+
+
+    .travel-card {
+        width:
+            100%;
+
+        max-width:
+            510px;
+
+        transform:
+            none;
+
+        animation:
+            tabletCardFloat
+            5s ease-in-out infinite;
+    }
+
+
+    .travel-image {
+        width:
+            100%;
+
+        max-height:
+            none;
+    }
+
+
+    /* BADGES DO CARD */
+
+    .floating-badge-top {
+        right:
+            0;
+
+        top:
+            16%;
+    }
+
+
+    .floating-location {
+        left:
+            0;
+
+        bottom:
+            16%;
+    }
+
+
+    /* DECORAÇÕES */
+
+    .travel-line-1 {
+        left:
+            2%;
+
+        top:
+            10%;
+    }
+
+
+    .travel-line-2 {
+        right:
+            3%;
+
+        bottom:
+            9%;
+    }
+
+
+    /* Scroll indicator some no tablet */
+
+    .scroll-indicator {
+        display:
+            none;
+    }
+
+
+    /* Segunda seção */
+
+    .intro-preview {
+        min-height:
+            390px;
+
+        padding:
+            80px 40px;
+
+        text-align:
+            center;
+    }
+
+
+    .intro-preview-container {
+        max-width:
+            650px;
+    }
+
+
+    .intro-preview h2,
+    .intro-preview p {
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+    }
+
+}
+
+
+
+@keyframes tabletCardFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-6px);
+    }
+
+}
+
+
+
+/* =========================================================
+   CELULARES
+   até 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+    /* =====================================================
+       HERO
+    ====================================================== */
+
+    .hero {
+        min-height:
+            auto;
+
+        padding:
+            30px 18px 65px;
+    }
+
+
+    .hero-container {
+        width:
+            100%;
+
+        max-width:
+            100%;
+
+        gap:
+            32px;
+    }
+
+
+    /* Fundo menos exagerado no celular */
+
+    .hero::after {
+        width:
+            450px;
+
+        height:
+            450px;
+
+        left:
+            -330px;
+
+        bottom:
+            -300px;
+
+        border-width:
+            50px;
+    }
+
+
+    .bg-circle-1 {
+        width:
+            180px;
+
+        height:
+            180px;
+
+        top:
+            -90px;
+
+        right:
+            -60px;
+    }
+
+
+    .bg-circle-2,
+    .bg-circle-3 {
+        display:
+            none;
+    }
+
+
+    .travel-line {
+        display:
+            none;
+    }
+
+
+    /* =====================================================
+       LOGO
+    ====================================================== */
+
+    .hero-logo-wrapper {
+        margin-bottom:
+            15px;
+    }
+
+
+    .hero-logo {
+        width:
+            135px;
+    }
+
+
+    /* =====================================================
+       BADGE
+    ====================================================== */
+
+    .hero-badge {
+        max-width:
+            100%;
+
+        padding:
+            8px 11px;
+
+        margin-bottom:
+            16px;
+
+        gap:
+            5px;
+
+        font-size:
+            0.62rem;
+
+        white-space:
+            nowrap;
+    }
+
+
+    .badge-dot {
+        width:
+            3px;
+
+        height:
+            3px;
+
+        flex-basis:
+            3px;
+    }
+
+
+    /* =====================================================
+       TÍTULO
+    ====================================================== */
+
+    .hero-heading h1 {
+        max-width:
+            100%;
+
+        margin-bottom:
+            17px;
+
+        padding:
+            0 2px;
+
+        font-size:
+            clamp(2.5rem, 12vw, 3.2rem);
+
+        line-height:
+            1;
+
+        letter-spacing:
+            -2.5px;
+    }
+
+
+    /* =====================================================
+       TEXTO
+    ====================================================== */
+
+    .hero-description {
+        max-width:
+            420px;
+
+        margin-bottom:
+            24px;
+
+        padding:
+            0 4px;
+
+        font-size:
+            0.91rem;
+
+        line-height:
+            1.65;
+    }
+
+
+    /* =====================================================
+       BOTÕES
+    ====================================================== */
+
+    .hero-buttons {
+        width:
+            100%;
+
+        flex-direction:
+            column;
+
+        gap:
+            10px;
+
+        margin-bottom:
+            22px;
+    }
+
+
+    .btn {
+        width:
+            100%;
+
+        min-height:
+            56px;
+
+        justify-content:
+            flex-start;
+
+        padding:
+            0 17px;
+
+        font-size:
+            0.84rem;
+    }
+
+
+    .btn-icon {
+        width:
+            32px;
+
+        height:
+            32px;
+
+        flex:
+            0 0 32px;
+    }
+
+
+    .btn > span:nth-child(2) {
+        flex:
+            1;
+
+        text-align:
+            center;
+    }
+
+
+    .btn-arrow {
+        margin-left:
+            auto;
+    }
+
+
+    /* =====================================================
+       DETALHES
+    ====================================================== */
+
+    .hero-details {
+        justify-content:
+            center;
+
+        gap:
+            8px 14px;
+
+        font-size:
+            0.65rem;
+    }
+
+
+    .detail-divider {
+        display:
+            none;
+    }
+
+
+    /* =====================================================
+       CARD
+    ====================================================== */
+
+    .hero-visual {
+        width:
+            100%;
+
+        max-width:
+            450px;
+
+        padding:
+            0;
+    }
+
+
+    .travel-card {
+        width:
+            100%;
+
+        max-width:
+            100%;
+
+        padding:
+            9px;
+
+        border-radius:
+            24px;
+
+        transform:
+            none;
+
+        animation:
+            mobileCardFloat
+            5s ease-in-out infinite;
+    }
+
+
+    .travel-card::before {
+        border-radius:
+            23px;
+    }
+
+
+    .travel-image-wrapper {
+        border-radius:
+            17px;
+    }
+
+
+    /*
+       Como queremos a imagem inteira:
+       nada de altura fixa no mobile.
+    */
+
+    .travel-image {
+        width:
+            100%;
+
+        height:
+            auto;
+
+        max-height:
+            none;
+
+        object-fit:
+            contain;
+
+        border-radius:
+            17px;
+    }
+
+
+    /* =====================================================
+       ETIQUETA NA FOTO
+    ====================================================== */
+
+    .image-tag {
+        left:
+            8px;
+
+        right:
+            8px;
+
+        bottom:
+            8px;
+
+        width:
+            auto;
+
+        max-width:
+            none;
+
+        padding:
+            7px 9px;
+
+        border-radius:
+            12px;
+    }
+
+
+    .image-tag-icon {
+        width:
+            30px;
+
+        height:
+            30px;
+
+        flex:
+            0 0 30px;
+
+        border-radius:
+            9px;
+    }
+
+
+    .image-tag small {
+        font-size:
+            0.52rem;
+    }
+
+
+    .image-tag strong {
+        font-size:
+            0.63rem;
+    }
+
+
+    /* =====================================================
+       RODAPÉ CARD
+    ====================================================== */
+
+    .travel-card-footer {
+        min-height:
+            62px;
+
+        gap:
+            9px;
+
+        padding:
+            9px 3px 1px;
+    }
+
+
+    .mini-logo-wrapper {
+        width:
+            42px;
+
+        height:
+            42px;
+
+        flex:
+            0 0 42px;
+
+        border-radius:
+            11px;
+    }
+
+
+    .mini-logo {
+        width:
+            35px;
+
+        height:
+            35px;
+    }
+
+
+    .travel-card-text {
+        text-align:
+            left;
+    }
+
+
+    .travel-card-text strong {
+        font-size:
+            0.78rem;
+    }
+
+
+    .travel-card-text span {
+        max-width:
+            210px;
+
+        font-size:
+            0.57rem;
+    }
+
+
+    .card-heart {
+        width:
+            32px;
+
+        height:
+            32px;
+
+        flex:
+            0 0 32px;
+    }
+
+
+    /* =====================================================
+       BADGES LATERAIS
+       Retiramos no celular para não cobrir a foto
+    ====================================================== */
+
+    .floating-badge,
+    .floating-location {
+        display:
+            none;
+    }
+
+
+    /* =====================================================
+       BOTÕES FLUTUANTES
+    ====================================================== */
+
+    .floating-social {
+        right:
+            11px;
+
+        bottom:
+            12px;
+
+        gap:
+            8px;
+    }
+
+
+    .floating-social-btn {
+        width:
+            48px;
+
+        height:
+            48px;
+
+        font-size:
+            1.12rem;
+
+        box-shadow:
+            0 10px 23px
+            rgba(40, 16, 24, 0.20);
+    }
+
+
+    .floating-tooltip {
+        display:
+            none;
+    }
+
+
+    /* =====================================================
+       SEGUNDA SEÇÃO
+    ====================================================== */
+
+    .intro-preview {
+        min-height:
+            330px;
+
+        padding:
+            65px 20px;
+    }
+
+
+    .section-eyebrow {
+        font-size:
+            0.68rem;
+    }
+
+
+    .intro-preview h2 {
+        max-width:
+            420px;
+
+        font-size:
+            clamp(2.15rem, 10vw, 3rem);
+
+        line-height:
+            1.04;
+
+        letter-spacing:
+            -2px;
+    }
+
+
+    .intro-preview p {
+        max-width:
+            410px;
+
+        font-size:
+            0.87rem;
+
+        line-height:
+            1.65;
+    }
+
+}
+
+
+
+/* =========================================================
+   CELULARES PEQUENOS
+   até 430px
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .hero {
+        padding:
+            27px 15px 58px;
+    }
+
+
+    .hero-logo {
+        width:
+            125px;
+    }
+
+
+    .hero-badge {
+        font-size:
+            0.58rem;
+
+        padding:
+            7px 9px;
+    }
+
+
+    .hero-heading h1 {
+        font-size:
+            clamp(2.35rem, 12vw, 2.9rem);
+
+        letter-spacing:
+            -2.2px;
+    }
+
+
+    .hero-description {
+        font-size:
+            0.86rem;
+    }
+
+
+    .btn {
+        min-height:
+            54px;
+
+        padding:
+            0 14px;
+
+        font-size:
+            0.79rem;
+    }
+
+
+    .hero-detail {
+        font-size:
+            0.61rem;
+    }
+
+
+    .travel-card-text span {
+        max-width:
+            170px;
+    }
+
+
+    .floating-social-btn {
+        width:
+            45px;
+
+        height:
+            45px;
+    }
+
+}
+
+
+
+/* =========================================================
+   CELULARES MUITO PEQUENOS
+   360px e abaixo
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .hero {
+        padding-left:
+            12px;
+
+        padding-right:
+            12px;
+    }
+
+
+    .hero-logo {
+        width:
+            115px;
+    }
+
+
+    .hero-badge {
+        font-size:
+            0.53rem;
+
+        gap:
+            4px;
+    }
+
+
+    .hero-heading h1 {
+        font-size:
+            2.2rem;
+
+        letter-spacing:
+            -1.8px;
+    }
+
+
+    .hero-description {
+        font-size:
+            0.82rem;
+    }
+
+
+    .btn {
+        font-size:
+            0.75rem;
+
+        padding:
+            0 12px;
+    }
+
+
+    .hero-details {
+        flex-direction:
+            column;
+
+        align-items:
+            center;
+
+        gap:
+            6px;
+    }
+
+
+    .travel-card-text span {
+        max-width:
+            140px;
+    }
+
+
+    .card-heart {
+        display:
+            none;
+    }
+
+}
+
+
+
+/* =========================================================
+   CELULARES EM PAISAGEM
+========================================================= */
+
+@media (
+    max-height: 520px
+)
+and (
+    orientation: landscape
+) {
+
+    .hero {
+        min-height:
+            auto;
+
+        padding-top:
+            35px;
+
+        padding-bottom:
+            55px;
+    }
+
+
+    .hero-container {
+        grid-template-columns:
+            1fr 0.9fr;
+
+        max-width:
+            960px;
+
+        gap:
+            30px;
+
+        text-align:
+            left;
+    }
+
+
+    .hero-logo-wrapper {
+        margin:
+            0 0 12px;
+    }
+
+
+    .hero-logo {
+        width:
+            105px;
+    }
+
+
+    .hero-badge {
+        margin-bottom:
+            10px;
+    }
+
+
+    .hero-heading h1 {
+        margin-left:
+            0;
+
+        margin-right:
+            0;
+
+        margin-bottom:
+            10px;
+
+        font-size:
+            2.3rem;
+
+        letter-spacing:
+            -2px;
+    }
+
+
+    .hero-description {
+        margin-left:
+            0;
+
+        margin-right:
+            0;
+
+        margin-bottom:
+            15px;
+
+        font-size:
+            0.8rem;
+    }
+
+
+    .hero-buttons {
+        justify-content:
+            flex-start;
+
+        flex-direction:
+            row;
+
+        margin-bottom:
+            12px;
+    }
+
+
+    .btn {
+        width:
+            auto;
+
+        min-height:
+            46px;
+
+        font-size:
+            0.73rem;
+    }
+
+
+    .hero-details {
+        justify-content:
+            flex-start;
+    }
+
+
+    .hero-visual {
+        padding:
+            0;
+    }
+
+
+    .travel-card {
+        max-width:
+            350px;
+    }
+
+
+    .floating-badge,
+    .floating-location {
+        display:
+            none;
+    }
+
+}
+
+
+
+/* =========================================================
+   ACESSIBILIDADE
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior:
+            auto;
+    }
+
+
+    *,
+    *::before,
+    *::after {
+        animation-duration:
+            0.01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            0.01ms !important;
+
+        scroll-behavior:
+            auto !important;
+    }
+
+
+    .reveal,
+    .reveal-visual {
+        opacity:
+            1;
+
+        transform:
+            none;
+    }
+
+}
